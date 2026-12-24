@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Beshoy Nader, AI and data student</title>
+<meta name="description" content="Search engines, language tools and data projects by Beshoy Nader, a Computer Science and AI student at Zewail City, Egypt. Open to internships.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Beshoy Nader, AI and data student">
+<meta property="og:description" content="Search engines, language tools and data projects. Type what you are hiring for and the page ranks my work for you.">
+<meta property="og:url" content="https://beshoy607.github.io/">
+<meta property="og:image" content="https://beshoy607.github.io/images/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://beshoy607.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..800&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<div class="top">
+  <header class="wrap bar">
+    <a class="name" href="#top" id="top">Beshoy Nader</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="wrap hero">
+    <div class="intro">
+      <h1>I build tools that read text and put the useful part first.</h1>
+      <p class="lead">I’m Beshoy Nader, a Computer Science and AI student at Zewail City in Egypt. I’m looking for an internship in machine learning, NLP or data.</p>
+      <p class="actions">
+        <a class="button" href="mailto:beshoynader111@icloud.com">Email me</a>
+        <a href="https://github.com/beshoy607">GitHub</a>
+        <a href="https://www.linkedin.com/in/beshoy-nader-ab7a2836a/">LinkedIn</a>
+      </p>
+    </div>
+
+    <section class="finder" id="finder" aria-labelledby="finder-title" hidden>
+      <h2 id="finder-title"><label for="query">What are you hiring for?</label></h2>
+      <input id="query" type="search" autocomplete="off" spellcheck="false" maxlength="5000" placeholder="Type a skill or paste a job ad">
+      <p class="examples" id="examples">Try
+        <button type="button">Python, NLP and data</button>
+        <button type="button">data visualization</button>
+        <button type="button">C++ data structures</button>
+        <button type="button">machine learning</button>
+      </p>
+      <p class="status" id="status" role="status"></p>
+      <ol class="results" id="results"></ol>
+      <details id="why" hidden>
+        <summary>Why this order?</summary>
+        <p id="why-text"></p>
+        <div class="scroll"><table>
+          <thead><tr><th scope="col">Word</th><th scope="col">Uses</th><th scope="col">Found in</th><th scope="col">Points</th></tr></thead>
+          <tbody id="why-rows"></tbody>
+        </table></div>
+        <p>This is TF-IDF, scored the same way as in my <a href="#news-search">BBC News search engine</a>: a word counts for more when a project uses it often and few others use it at all. It runs in your browser and sends nothing anywhere.</p>
+      </details>
+    </section>
+  </div>
+</div>
+
+<main>
+<section class="wrap" id="projects" aria-labelledby="projects-title">
+  <h2 class="section-title" id="projects-title">Projects</h2>
+
+  <article class="case" id="meftah" data-name="Meftah">
+    <div>
+    <header>
+      <h3>Meftah</h3>
+      <p class="what">Reads your CV and the jobs companies are hiring for now, then tells you which skill to pick up next.</p>
+      <p class="links" data-skip>
+        <a class="button" href="https://beshoy607.github.io/meftah/">Open the website</a>
+        <a href="https://github.com/beshoy607/meftah">Read the code</a>
+      </p>
+    </header>
+    <figure class="plan" data-skip>
+      <figcaption>An example student with 29 openings at their level. Each square is a job.</figcaption>
+      <div class="squares" id="squares" role="img" aria-label="Of 29 openings, 3 match today. PyTorch adds 7, language models add 2 and SQL adds 4. 13 stay out of reach."></div>
+      <ul class="key">
+        <li><i class="s-now"></i>3 match today</li>
+        <li><i class="s-1"></i>7 more after PyTorch</li>
+        <li><i class="s-2"></i>2 more after LLMs</li>
+        <li><i class="s-3"></i>4 more after SQL</li>
+        <li><i class="s-out"></i>13 still out of reach</li>
+      </ul>
+      <p>That plan reaches 16 jobs. Trying every combination of three skills finds 17 at best.</p>
+    </figure>
+    </div>
+    <div>
+    <figure class="shot" data-skip>
+      <a href="https://beshoy607.github.io/meftah/"><img src="images/meftah.jpg" width="1092" height="1065" alt="The Meftah website telling a student to learn PyTorch next because it unlocks 7 jobs, above a bar chart of jobs matched after each skill"></a>
+    </figure>
+    <div class="story">
+      <h4>The problem</h4>
+      <p data-skip>Counting keywords says Python appears in most job ads. It does not say what to do about it. A useful answer has to notice that “Python or R” is one requirement, and that “Docker is a plus” is not a requirement at all.</p>
+      <h4>What I built</h4>
+      <p>A Python package collects postings every day from three public job board APIs, splits each one into required and optional parts, and plans which skills bring the most jobs within reach. The website repeats that logic in JavaScript, so a CV is read in the browser and never uploaded.</p>
+      <h4>How well it works</h4>
+      <p>It read 34 of 40 randomly drawn requirement lines fully correctly, up from 27 of 40 in the first version. The sample is small, and the AI assistant that helped me write the code did the checking, so I treat it as a rough guide. 240 automated tests run on Windows and Linux.</p>
+      <h4>What it cannot do yet</h4>
+      <p>Most of its jobs are in the United States and Europe. Local employers in Egypt are not covered.</p>
+      <p class="tools">Python, JavaScript, REST APIs, rule-based natural language processing (NLP), data pipeline, pytest, GitHub Actions</p>
+    </div>
+    </div>
+  </article>
+
+  <article class="case" id="news-search" data-name="BBC News search engine">
+    <div>
+    <header>
+      <h3>BBC News search engine</h3>
+      <p class="what">Searches about 42,000 news articles by exact words, by related words or by meaning.</p>
+      <p class="links" data-skip><a class="button" href="https://github.com/beshoy607/BBC-News-Search-Engine">Read the code</a></p>
+    </header>
+    <figure class="words" data-skip>
+      <figcaption>Words the model learned to add, from the articles alone</figcaption>
+      <dl>
+        <div><dt>war</dt><dd>invasion, russia, russians</dd></div>
+        <div><dt>oil</dt><dd>gas, supply, supplies</dd></div>
+        <div><dt>prices</dt><dd>rising, driven, highs</dd></div>
+        <div><dt>covid</dt><dd>pandemic, lockdown, exams</dd></div>
+      </dl>
+      <p>Nobody told it that covid and exams belong together. It picked that up from the articles.</p>
+    </figure>
+    </div>
+    <div>
+    <div class="story">
+      <h4>The problem</h4>
+      <p>A search engine that only matches exact words misses every article that says the same thing differently.</p>
+      <h4>What we built</h4>
+      <p>Three ways to search the same news, in a team of two. TF-IDF ranks articles with an inverted index written from scratch. Word2Vec, trained on the articles, expands the query with related words. BERT sentence embeddings compare meaning with cosine similarity. A Flask web app offers all three, with filters by year and highlighted matches.</p>
+      <h4>What the results taught me</h4>
+      <p>For the query “war”, plain TF-IDF gave its top five articles exactly the same score, so their order meant nothing. With related words added, the top five split into two score levels. Short texts need more than word counts to rank well.</p>
+      <h4>What is missing</h4>
+      <p>Nobody has judged by hand which articles are relevant, so I can show how the three methods differ but not prove which is best.</p>
+      <p class="tools">Python, natural language processing (NLP), machine learning, information retrieval, Gensim, Sentence Transformers, scikit-learn, NLTK, Pandas, NumPy, Flask, BeautifulSoup</p>
+    </div>
+    </div>
+  </article>
+
+  <div class="smaller">
+    <article id="web-data" data-name="Web data and networks">
+      <h3>Web data and networks</h3>
+      <svg class="network" data-skip viewBox="0 0 640 360" role="img" aria-label="Network from the project linking 7 iPhone models to 11 accessories">
+      <g class="edges"><path d="M190 44C300 44 330 30 440 30"/><path d="M190 44C300 44 330 120 440 120"/><path d="M190 44C300 44 330 150 440 150"/><path d="M190 44C300 44 330 60 440 60"/><path d="M190 89C300 89 330 90 440 90"/><path d="M190 89C300 89 330 210 440 210"/><path d="M190 89C300 89 330 120 440 120"/><path d="M190 89C300 89 330 60 440 60"/><path d="M190 135C300 135 330 240 440 240"/><path d="M190 135C300 135 330 270 440 270"/><path d="M190 135C300 135 330 180 440 180"/><path d="M190 135C300 135 330 150 440 150"/><path d="M190 180C300 180 330 120 440 120"/><path d="M190 180C300 180 330 270 440 270"/><path d="M190 180C300 180 330 300 440 300"/><path d="M190 180C300 180 330 330 440 330"/><path d="M190 225C300 225 330 240 440 240"/><path d="M190 225C300 225 330 210 440 210"/><path d="M190 225C300 225 330 180 440 180"/><path d="M190 225C300 225 330 300 440 300"/><path d="M190 271C300 271 330 270 440 270"/><path d="M190 271C300 271 330 150 440 150"/><path d="M190 271C300 271 330 300 440 300"/><path d="M190 271C300 271 330 330 440 330"/><path d="M190 316C300 316 330 240 440 240"/><path d="M190 316C300 316 330 210 440 210"/><path d="M190 316C300 316 330 270 440 270"/><path d="M190 316C300 316 330 300 440 300"/><path d="M190 316C300 316 330 330 440 330"/></g><g class="models"><circle cx="190" cy="44" r="7.6"/><text x="170" y="49" text-anchor="end">iPhone 12</text><circle cx="190" cy="89" r="7.6"/><text x="170" y="94" text-anchor="end">iPhone 13</text><circle cx="190" cy="135" r="7.6"/><text x="170" y="140" text-anchor="end">iPhone 14</text><circle cx="190" cy="180" r="7.6"/><text x="170" y="185" text-anchor="end">iPhone 14 Pro</text><circle cx="190" cy="225" r="7.6"/><text x="170" y="230" text-anchor="end">iPhone 15</text><circle cx="190" cy="271" r="7.6"/><text x="170" y="276" text-anchor="end">iPhone 15 Pro</text><circle cx="190" cy="316" r="8.5"/><text x="170" y="321" text-anchor="end">iPhone 15 Pro Max</text></g><g class="extras"><circle cx="440" cy="30" r="4.9"/><text x="460" y="35">Lightning Cable</text><circle cx="440" cy="60" r="5.8"/><text x="460" y="65">iPhone Case</text><circle cx="440" cy="90" r="4.9"/><text x="460" y="95">AirPods</text><circle cx="440" cy="120" r="6.7"/><text x="460" y="125">MagSafe Charger</text><circle cx="440" cy="150" r="6.7"/><text x="460" y="155">Screen Protector</text><circle cx="440" cy="180" r="5.8"/><text x="460" y="185">Power Bank</text><circle cx="440" cy="210" r="6.7"/><text x="460" y="215">Camera Lens Protector</text><circle cx="440" cy="240" r="6.7"/><text x="460" y="245">AirPods Pro</text><circle cx="440" cy="270" r="7.6"/><text x="460" y="275">MagSafe Wallet</text><circle cx="440" cy="300" r="7.6"/><text x="460" y="305">USB-C Cable</text><circle cx="440" cy="330" r="6.7"/><text x="460" y="335">Wireless Charger</text></g></svg>
+      <p>Collects articles about iPhones from Wikinews and Wikipedia in three ways: parsing HTML, calling an API and driving a real browser with Selenium. A desktop app then draws the data as charts and network graphs.</p>
+      <p>The networks show which products connect to which, with centrality, community detection and k-means clustering, a machine learning method. Prices and product links were entered by hand to practise the methods, so they are not market data.</p>
+      <p class="tools">Python, web scraping, data visualization, BeautifulSoup, Selenium, Wikipedia API, Pandas, NumPy, Matplotlib, Seaborn, NetworkX, scikit-learn, Tkinter</p>
+      <p class="links" data-skip><a href="https://github.com/beshoy607/Web-Scraping-with-Python">Read the code</a></p>
+    </article>
+
+    <article id="traffic" data-name="Smart city traffic simulation">
+      <h3>Smart city traffic simulation</h3>
+      <div class="lane" data-skip role="img" aria-label="Order at a green light: emergency vehicles first, then public transport, freight and normal cars"><span>Emergency</span><span>Public transport</span><span>Freight</span><span>Normal cars</span></div>
+      <p>Simulates city intersections one time step at a time. Emergency vehicles go first, cars that wait too long give up, and blocked lanes send traffic to a neighbouring intersection.</p>
+      <p>Built by a team of four for a data structures course, with the linked lists, queues and priority queues written from scratch. I wrote the vehicle classes, the traffic lights and the city map.</p>
+      <p class="tools">C++, data structures, algorithms, object-oriented programming</p>
+      <p class="links" data-skip><a href="https://github.com/beshoy607/Smart-City-Traffic-Management-System">Read the code</a></p>
+    </article>
+
+    <article id="course-system" data-name="Course management system">
+      <h3>Course management system</h3>
+      <p>A console app for university registration. Admins manage courses with capacities and schedules. Students register, drop and view their timetable, and a full course turns them away.</p>
+      <p class="tools">C++, object-oriented programming, file storage</p>
+      <p class="links" data-skip><a href="https://github.com/beshoy607/course-management-system">Read the code</a></p>
+    </article>
+
+    <article id="budget" data-name="Budget tracker">
+      <h3>Budget tracker</h3>
+      <p>A small desktop app that records expenses, warns you when you go over budget and shows where most of the money goes.</p>
+      <p class="tools">Python, Tkinter, JSON</p>
+      <p class="links" data-skip><a href="https://github.com/beshoy607/budget-tracker">Read the code</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="index" id="skills" aria-labelledby="skills-title">
+  <div class="wrap">
+    <h2 class="section-title" id="skills-title">Skills, and where I used them</h2>
+    <p class="section-lead">An index, like the one at the back of a book. If a skill is here, you can open the code that uses it.</p>
+    <ul class="terms">
+      <li><b>BeautifulSoup</b> <a href="#news-search">News search</a>, <a href="#web-data">Web data</a></li>
+      <li><b>BERT embeddings</b> <a href="#news-search">News search</a></li>
+      <li><b>C++</b> <a href="#traffic">Traffic</a>, <a href="#course-system">Courses</a></li>
+      <li><b>Community detection</b> <a href="#web-data">Web data</a></li>
+      <li><b>Cosine similarity</b> <a href="#news-search">News search</a></li>
+      <li><b>Data structures</b> <a href="#traffic">Traffic</a>, <a href="#news-search">News search</a></li>
+      <li><b>Flask</b> <a href="#news-search">News search</a></li>
+      <li><b>Gensim</b> <a href="#news-search">News search</a></li>
+      <li><b>GitHub Actions</b> <a href="#meftah">Meftah</a></li>
+      <li><b>Information retrieval</b> <a href="#news-search">News search</a></li>
+      <li><b>JavaScript</b> <a href="#meftah">Meftah</a></li>
+      <li><b>Jupyter</b> <a href="#news-search">News search</a>, <a href="#web-data">Web data</a></li>
+      <li><b>K-means</b> <a href="#web-data">Web data</a></li>
+      <li><b>Matplotlib</b> <a href="#web-data">Web data</a></li>
+      <li><b>NetworkX</b> <a href="#web-data">Web data</a></li>
+      <li><b>NLTK</b> <a href="#news-search">News search</a></li>
+      <li><b>NumPy</b> <a href="#news-search">News search</a>, <a href="#web-data">Web data</a></li>
+      <li><b>Object-oriented design</b> <a href="#traffic">Traffic</a>, <a href="#course-system">Courses</a></li>
+      <li><b>Pandas</b> <a href="#news-search">News search</a>, <a href="#web-data">Web data</a></li>
+      <li><b>pytest</b> <a href="#meftah">Meftah</a></li>
+      <li><b>Python</b> <a href="#meftah">Meftah</a>, <a href="#news-search">News search</a>, <a href="#web-data">Web data</a>, <a href="#budget">Budget</a></li>
+      <li><b>REST APIs</b> <a href="#meftah">Meftah</a>, <a href="#web-data">Web data</a></li>
+      <li><b>scikit-learn</b> <a href="#news-search">News search</a>, <a href="#web-data">Web data</a></li>
+      <li><b>Seaborn</b> <a href="#web-data">Web data</a></li>
+      <li><b>Selenium</b> <a href="#web-data">Web data</a></li>
+      <li><b>Sentence Transformers</b> <a href="#news-search">News search</a></li>
+      <li><b>TF-IDF</b> <a href="#news-search">News search</a>, <a href="#finder">this page</a></li>
+      <li><b>Tkinter</b> <a href="#web-data">Web data</a>, <a href="#budget">Budget</a></li>
+      <li><b>Word2Vec</b> <a href="#news-search">News search</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap education" id="education" aria-labelledby="education-title">
+  <h2 class="section-title" id="education-title">Education</h2>
+  <div>
+    <p class="degree">BSc in Computer Science and Artificial Intelligence</p>
+    <p>Zewail University of Science and Technology, September 2024 to May 2028</p>
+    <div id="coursework" data-fallback="Coursework">
+      <h3>Relevant courses</h3>
+      <ul>
+        <li>Machine Learning</li>
+        <li>Data Mining and Information Retrieval</li>
+        <li>Data Integration and Visualization</li>
+        <li>Data Acquisition</li>
+        <li>Data Governance</li>
+        <li>Introduction to Database Systems</li>
+        <li>Knowledge Representation and Reasoning</li>
+        <li>Probability and Statistics</li>
+        <li>Linear Algebra</li>
+        <li>Algorithm Design and Analysis</li>
+        <li>Data Structures</li>
+        <li>Computer Networks</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>Have an internship or a question?</h2>
+    <p><a class="mail" href="mailto:beshoynader111@icloud.com">beshoynader111@icloud.com</a></p>
+    <p class="actions">
+      <a href="https://github.com/beshoy607">GitHub</a>
+      <a href="https://www.linkedin.com/in/beshoy-nader-ab7a2836a/">LinkedIn</a>
+      <a href="https://github.com/beshoy607/beshoy607.github.io">Code for this page</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
