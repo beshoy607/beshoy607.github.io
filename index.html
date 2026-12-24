@@ -148,6 +148,51 @@
     </div>
   </article>
 
+  <article class="case" id="neural-network" data-name="Neural network from scratch">
+    <div>
+    <header>
+      <h3>Neural network from scratch</h3>
+      <p class="what">Reads handwritten digits and gets 97.8% of them right, using NumPy and no machine learning library.</p>
+      <p class="links" data-skip>The code is private for now.</p>
+    </header>
+    <figure class="gains" data-skip>
+      <figcaption>Digits read correctly, out of 10,000 new ones, after each change</figcaption>
+      <dl>
+        <div><dt>First version</dt><dd><svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect width="66.9" height="8"/></svg>66.9%</dd></div>
+        <div><dt>Smaller, more frequent updates</dt><dd><svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect width="94.3" height="8"/></svg>94.3%</dd></div>
+        <div><dt>More training images</dt><dd><svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect width="97.1" height="8"/></svg>97.1%</dd></div>
+        <div><dt>Softmax output</dt><dd><svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect width="97.1" height="8"/></svg>97.1%</dd></div>
+        <div><dt>ReLU and better starting weights</dt><dd><svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect width="97.7" height="8"/></svg>97.7%</dd></div>
+        <div><dt>Adam</dt><dd><svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect width="97.8" height="8"/></svg>97.8%</dd></div>
+      </dl>
+      <p>Each bar keeps the changes above it and is the average of three runs.</p>
+    </figure>
+    </div>
+    <div>
+    <figure class="misses" data-skip>
+      <figcaption>Five digits it still gets wrong</figcaption>
+      <ul>
+        <li><img src="images/digit-1.png" width="28" height="28" alt="Handwritten 6">Read as 1, is 6</li>
+        <li><img src="images/digit-2.png" width="28" height="28" alt="Handwritten 6">Read as 4, is 6</li>
+        <li><img src="images/digit-3.png" width="28" height="28" alt="Handwritten 1">Read as 2, is 1</li>
+        <li><img src="images/digit-4.png" width="28" height="28" alt="Handwritten 5">Read as 6, is 5</li>
+        <li><img src="images/digit-5.png" width="28" height="28" alt="Handwritten 0">Read as 8, is 0</li>
+      </ul>
+    </figure>
+    <div class="story">
+      <h4>The problem</h4>
+      <p>My first version, for a machine learning course, was right only 67% of the time. The same network in Keras did far better, and I thought the library was simply stronger.</p>
+      <h4>What I built</h4>
+      <p>The whole network in NumPy: the forward pass, the loss, backpropagation, gradient descent and the Adam optimizer. The tests compare backpropagation with gradients measured directly, by nudging every weight.</p>
+      <h4>What the results taught me</h4>
+      <p>The library was not the reason. My version saw all the images before each correction, so it corrected itself only 120 times. Correcting after every 64 images took it from 67% to 94%, with less work. With every change in, it matches the same network in scikit-learn, which scores 97.6%.</p>
+      <h4>What it cannot do yet</h4>
+      <p>It sees a list of pixels and does not know which ones are neighbours. A convolutional network would, and usually passes 99% on these digits.</p>
+      <p class="tools">Python, NumPy, neural networks, deep learning, machine learning, backpropagation, image classification, pytest</p>
+    </div>
+    </div>
+  </article>
+
   <div class="smaller">
     <article id="web-data" data-name="Web data and networks">
       <h3>Web data and networks</h3>
@@ -199,9 +244,10 @@
 <section class="index" id="skills" aria-labelledby="skills-title">
   <div class="wrap">
     <h2 class="section-title" id="skills-title">Skills, and where I used them</h2>
-    <p class="section-lead">An index, like the one at the back of a book. If a skill is here, you can open the code that uses it.</p>
+    <p class="section-lead">An index, like the one at the back of a book. Each skill leads to the projects that use it.</p>
     <ul class="terms">
       <li><b>ASP.NET Core</b> <a href="#shop">Online shop</a></li>
+      <li><b>Backpropagation</b> <a href="#neural-network">Neural network</a></li>
       <li><b>BeautifulSoup</b> <a href="#news-search">News search</a>, <a href="#web-data">Web data</a></li>
       <li><b>BERT embeddings</b> <a href="#news-search">News search</a></li>
       <li><b>C#</b> <a href="#shop">Online shop</a></li>
@@ -219,12 +265,13 @@
       <li><b>K-means</b> <a href="#web-data">Web data</a></li>
       <li><b>Matplotlib</b> <a href="#web-data">Web data</a></li>
       <li><b>NetworkX</b> <a href="#web-data">Web data</a></li>
+      <li><b>Neural networks</b> <a href="#neural-network">Neural network</a></li>
       <li><b>NLTK</b> <a href="#news-search">News search</a></li>
-      <li><b>NumPy</b> <a href="#news-search">News search</a>, <a href="#web-data">Web data</a></li>
+      <li><b>NumPy</b> <a href="#neural-network">Neural network</a>, <a href="#news-search">News search</a>, <a href="#web-data">Web data</a></li>
       <li><b>Object-oriented design</b> <a href="#traffic">Traffic</a>, <a href="#course-system">Courses</a></li>
       <li><b>Pandas</b> <a href="#news-search">News search</a>, <a href="#web-data">Web data</a></li>
-      <li><b>pytest</b> <a href="#meftah">Meftah</a></li>
-      <li><b>Python</b> <a href="#meftah">Meftah</a>, <a href="#news-search">News search</a>, <a href="#web-data">Web data</a>, <a href="#budget">Budget</a></li>
+      <li><b>pytest</b> <a href="#meftah">Meftah</a>, <a href="#neural-network">Neural network</a></li>
+      <li><b>Python</b> <a href="#meftah">Meftah</a>, <a href="#neural-network">Neural network</a>, <a href="#news-search">News search</a>, <a href="#web-data">Web data</a>, <a href="#budget">Budget</a></li>
       <li><b>REST APIs</b> <a href="#meftah">Meftah</a>, <a href="#web-data">Web data</a></li>
       <li><b>scikit-learn</b> <a href="#news-search">News search</a>, <a href="#web-data">Web data</a></li>
       <li><b>Seaborn</b> <a href="#web-data">Web data</a></li>
