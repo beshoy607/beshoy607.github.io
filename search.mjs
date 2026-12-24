@@ -8,7 +8,7 @@ const STOP_WORDS = new Set((
   "i me my we our you your he she they who what which how do does need want looking someone or"
 ).split(" "));
 
-const WORD = /c\+\+|\b[a-z]+\b/gi;
+const WORD = /c\+\+|c#|\b[a-z]+\b/gi;
 
 function normalise(raw) {
   const word = raw.toLowerCase();

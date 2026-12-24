@@ -37,8 +37,8 @@ test("explains each score word by word", () => {
   close(top.terms.reduce((sum, term) => sum + term.points, 0), top.score);
 });
 
-test("keeps C++ as a word of its own", () => {
-  assert.deepEqual(tokenize("C++ and C"), ["c++", "c"]);
+test("keeps C++ and C# as words of their own", () => {
+  assert.deepEqual(tokenize("C++, C# and C"), ["c++", "c#", "c"]);
 });
 
 test("ignores filler words in a question", () => {

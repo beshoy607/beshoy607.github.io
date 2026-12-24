@@ -51,6 +51,7 @@
       <p class="examples" id="examples">Try
         <button type="button">Python, NLP and data</button>
         <button type="button">data visualization</button>
+        <button type="button">SQL databases</button>
         <button type="button">C++ data structures</button>
         <button type="button">machine learning</button>
       </p>
@@ -158,6 +159,15 @@
       <p class="links" data-skip><a href="https://github.com/beshoy607/Web-Scraping-with-Python">Read the code</a></p>
     </article>
 
+    <article id="shop" data-name="Online shop database">
+      <h3>Online shop database</h3>
+      <svg class="schema" data-skip viewBox="0 0 640 364" role="img" aria-label="The 11 tables of the shop and how they connect. Users have carts, orders and reviews. Orders have items, a payment and a shipment. Product and Review are highlighted.">
+      <g class="edges"><path d="M148 118C164 118 164 54 180 54"/><path d="M304 54C320 54 320 54 336 54"/><path d="M460 54C476 54 476 118 492 118"/><path d="M148 118C203 118 203 118 258 118"/><path d="M382 118C437 118 437 118 492 118"/><path d="M148 118C164 118 164 182 180 182"/><path d="M304 182C320 182 320 182 336 182"/><path d="M460 182C476 182 476 118 492 118"/><path d="M304 182C320 182 320 246 336 246"/><path d="M304 182C320 182 320 310 336 310"/><path d="M460 310C476 310 476 310 492 310"/><path d="M554 72V100"/></g><g><rect x="24" y="100" width="124" height="36" rx="4"/><text x="86" y="123" text-anchor="middle">User</text></g><g><rect x="180" y="36" width="124" height="36" rx="4"/><text x="242" y="59" text-anchor="middle">Cart</text></g><g><rect x="336" y="36" width="124" height="36" rx="4"/><text x="398" y="59" text-anchor="middle">CartItem</text></g><g><rect x="492" y="36" width="124" height="36" rx="4"/><text x="554" y="59" text-anchor="middle">Category</text></g><g class="mine"><rect x="258" y="100" width="124" height="36" rx="4"/><text x="320" y="123" text-anchor="middle">Review</text></g><g class="mine"><rect x="492" y="100" width="124" height="36" rx="4"/><text x="554" y="123" text-anchor="middle">Product</text></g><g><rect x="180" y="164" width="124" height="36" rx="4"/><text x="242" y="187" text-anchor="middle">Order</text></g><g><rect x="336" y="164" width="124" height="36" rx="4"/><text x="398" y="187" text-anchor="middle">OrderItem</text></g><g><rect x="336" y="228" width="124" height="36" rx="4"/><text x="398" y="251" text-anchor="middle">Payment</text></g><g><rect x="336" y="292" width="124" height="36" rx="4"/><text x="398" y="315" text-anchor="middle">Shipment</text></g><g><rect x="492" y="292" width="124" height="36" rx="4"/><text x="554" y="315" text-anchor="middle">Shipper</text></g></svg>
+      <p>StyleSphere is a clothing shop on SQL Server with 11 related tables. Customers browse, order and review products. Admins manage the stock, ship orders and read sales reports.</p>
+      <p>I led a team of three for a database course and worked on the catalogue, the product pages, the reviews and the design. Pink marks the tables behind those pages. I later revised the project with an AI assistant, which found and fixed security and checkout bugs.</p>
+      <p class="tools">SQL, SQL Server, relational database design, C#, ASP.NET Core, Entity Framework Core</p>
+    </article>
+
     <article id="traffic" data-name="Smart city traffic simulation">
       <h3>Smart city traffic simulation</h3>
       <div class="lane" data-skip role="img" aria-label="Order at a green light: emergency vehicles first, then public transport, freight and normal cars"><span>Emergency</span><span>Public transport</span><span>Freight</span><span>Normal cars</span></div>
@@ -167,6 +177,7 @@
       <p class="links" data-skip><a href="https://github.com/beshoy607/Smart-City-Traffic-Management-System">Read the code</a></p>
     </article>
 
+    <div class="pair">
     <article id="course-system" data-name="Course management system">
       <h3>Course management system</h3>
       <p>A console app for university registration. Admins manage courses with capacities and schedules. Students register, drop and view their timetable, and a full course turns them away.</p>
@@ -180,20 +191,24 @@
       <p class="tools">Python, Tkinter, JSON</p>
       <p class="links" data-skip><a href="https://github.com/beshoy607/budget-tracker">Read the code</a></p>
     </article>
+    </div>
   </div>
 </section>
 
 <section class="index" id="skills" aria-labelledby="skills-title">
   <div class="wrap">
     <h2 class="section-title" id="skills-title">Skills, and where I used them</h2>
-    <p class="section-lead">An index, like the one at the back of a book. If a skill is here, you can open the code that uses it.</p>
+    <p class="section-lead">An index, like the one at the back of a book. Each skill leads to the projects that use it.</p>
     <ul class="terms">
+      <li><b>ASP.NET Core</b> <a href="#shop">Online shop</a></li>
       <li><b>BeautifulSoup</b> <a href="#news-search">News search</a>, <a href="#web-data">Web data</a></li>
       <li><b>BERT embeddings</b> <a href="#news-search">News search</a></li>
+      <li><b>C#</b> <a href="#shop">Online shop</a></li>
       <li><b>C++</b> <a href="#traffic">Traffic</a>, <a href="#course-system">Courses</a></li>
       <li><b>Community detection</b> <a href="#web-data">Web data</a></li>
       <li><b>Cosine similarity</b> <a href="#news-search">News search</a></li>
       <li><b>Data structures</b> <a href="#traffic">Traffic</a>, <a href="#news-search">News search</a></li>
+      <li><b>Database design</b> <a href="#shop">Online shop</a></li>
       <li><b>Flask</b> <a href="#news-search">News search</a></li>
       <li><b>Gensim</b> <a href="#news-search">News search</a></li>
       <li><b>GitHub Actions</b> <a href="#meftah">Meftah</a></li>
@@ -214,6 +229,7 @@
       <li><b>Seaborn</b> <a href="#web-data">Web data</a></li>
       <li><b>Selenium</b> <a href="#web-data">Web data</a></li>
       <li><b>Sentence Transformers</b> <a href="#news-search">News search</a></li>
+      <li><b>SQL and SQL Server</b> <a href="#shop">Online shop</a></li>
       <li><b>TF-IDF</b> <a href="#news-search">News search</a>, <a href="#finder">this page</a></li>
       <li><b>Tkinter</b> <a href="#web-data">Web data</a>, <a href="#budget">Budget</a></li>
       <li><b>Word2Vec</b> <a href="#news-search">News search</a></li>
